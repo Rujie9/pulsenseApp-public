@@ -1,0 +1,26 @@
+{
+  "exercises": [
+    {
+      "exerciseid":0,
+      "name":"Push Up",
+      "img":"../assets/image/chest/pushup.png",
+      "muscleGroup":"Upper Body",
+      "description":"A basic upper body exercise.",
+      "pr": 0,
+      "prunit": "kg",
+      "volumepr": 0,
+      "volumeprunit": "kg"
+    },
+    {
+      "exerciseid":1,
+      "name":"Bench Press",
+      "img":"../assets/image/chest/pushup.png",
+      "muscleGroup":"Upper Body",
+      "description":"A basic upper body exercise.",
+      "pr": 0,
+      "prunit": "kg",
+      "volumepr": 0,
+      "volumeprunit": "kg"
+    }
+  ]
+}

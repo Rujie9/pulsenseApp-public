@@ -1,0 +1,98 @@
+{
+  "routines":[
+    {
+      "name":"Push",
+      "description":"A routine that help to grow your entire body.",
+      "exercises":[
+        {
+          "exerciseid":0,
+          "description":"A basic upper body exercise.",
+          "sets":[
+            {
+              "setid":1,
+              "reps":10,
+              "weight": 50,
+              "weightunit": "kg",
+              "rest": 60
+            },
+            {
+              "setid":1,
+              "reps":10,
+              "weight": 50,
+              "weightunit": "kg",
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "exerciseid":1,
+          "description":"A basic lower body exercise.",
+          "sets":[
+            {
+              "setid":1,
+              "reps":10,
+              "weight": 50,
+              "weightunit": "kg",
+              "rest": 60
+            },
+            {
+              "setid":1,
+              "reps":10,
+              "weight": 50,
+              "weightunit": "kg",
+              "rest": 60
+            }
+          ]
+        }
+      ]
+
+    },
+    {
+      "name":"Push",
+      "description":"A routine that help to grow your entire body.",
+      "exercises":[
+        {
+          "exerciseid":0,
+          "description":"A basic upper body exercise.",
+          "sets":[
+            {
+              "setid":1,
+              "reps":10,
+              "weight": 50,
+              "weightunit": "kg",
+              "rest": 60
+            },
+            {
+              "setid":1,
+              "reps":10,
+              "weight": 50,
+              "weightunit": "kg",
+              "rest": 60
+            }
+          ]
+        },
+        {
+          "exerciseid":1,
+          "description":"A basic lower body exercise.",
+          "sets":[
+            {
+              "setid":1,
+              "reps":10,
+              "weight": 50,
+              "weightunit": "kg",
+              "rest": 60
+            },
+            {
+              "setid":1,
+              "reps":10,
+              "weight": 50,
+              "weightunit": "kg",
+              "rest": 60
+            }
+          ]
+        }
+      ]
+
+    }
+  ]
+}

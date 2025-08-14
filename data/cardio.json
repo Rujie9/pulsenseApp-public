@@ -1,0 +1,22 @@
+{
+  "cardio": [{
+    "id": 1,
+    "name": "walking",
+    
+  },
+  {
+    "id": 2,
+    "name": "HIIT",
+    "description": "High-Intensity Interval Training (HIIT) involves short bursts of intense exercise followed by rest or low-intensity periods. It's efficient for burning calories and improving fitness.",
+    "benefits": [
+      "Burns calories quickly",
+      "Improves metabolic rate",
+      "Can be done with minimal equipment"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Kettlebells",
+      "Resistance bands"
+    ]
+  }]
+}
